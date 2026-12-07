@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-06T08:00:18.100Z",
+  "generatedAt": "2026-12-07T08:47:53.289Z",
   "regions": {
     "jp": {
       "policyRate": {
         "current": 1.227,
-        "currentDate": "2026-12-02",
+        "currentDate": "2026-12-03",
         "phase": "利上げ局面",
         "lastChange": {
           "date": "2026-09-24",
@@ -12,7 +12,7 @@
           "to": 1.25,
           "direction": "up"
         },
-        "sinceLastChangeDays": 73,
+        "sinceLastChangeDays": 74,
         "series": [
           {
             "date": "2025-09-01",
@@ -1228,6 +1228,10 @@
           },
           {
             "date": "2026-12-02",
+            "value": 1.227
+          },
+          {
+            "date": "2026-12-03",
             "value": 1.227
           }
         ]
@@ -3953,6 +3957,10 @@
       {
         "date": "2026-12-04",
         "value": 3783.300048828125
+      },
+      {
+        "date": "2026-12-07",
+        "value": 3811.300048828125
       }
     ]
   },
